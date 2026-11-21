@@ -1,0 +1,519 @@
+{
+  "source": "output/flan_evaluation/rs_output_lengths/run_20261101T125023_557980Z/selected_articles.json",
+  "seconds": 242.38583683397155,
+  "unique": 72,
+  "redundant": 0,
+  "dropped": 1,
+  "errors": 0,
+  "articles": [
+    {
+      "source_index": 1,
+      "title": "Circle defends USDC economics as stablecoin rivals court its partners with bigger cut",
+      "inference_s": 4.606174040935002,
+      "status": "unique",
+      "db_id": 1
+    },
+    {
+      "source_index": 2,
+      "title": "Citrini sees a tokenization boom. The harder question is who profits",
+      "inference_s": 3.5734646660275757,
+      "status": "unique",
+      "db_id": 2
+    },
+    {
+      "source_index": 3,
+      "title": "‘Wow, it’s a real discovery’: Claude cracks a 25-year NSA number mystery",
+      "inference_s": 3.85878066602163,
+      "status": "unique",
+      "db_id": 3
+    },
+    {
+      "source_index": 4,
+      "title": "Satoshi-era bitcoin faces a bigger quantum threat after Google’s new Willow breakthrough",
+      "inference_s": 3.278788792085834,
+      "status": "unique",
+      "db_id": 4
+    },
+    {
+      "source_index": 5,
+      "title": "Traders will soon be able to bet on whether Coinbase, Robinhood and Marathon will hit their targets",
+      "inference_s": 3.658651708974503,
+      "status": "unique",
+      "db_id": 5
+    },
+    {
+      "source_index": 6,
+      "title": "Quantum Alliance forms amid warnings 6.4 million bitcoin face future quantum threat",
+      "inference_s": 3.0233445829944685,
+      "status": "unique",
+      "db_id": 6
+    },
+    {
+      "source_index": 7,
+      "title": "Tokenized Tesla surges as Elon Musk unveils SpaceX-powered flying Roadster prototype",
+      "inference_s": 2.3964986669598147,
+      "status": "unique",
+      "db_id": 7
+    },
+    {
+      "source_index": 8,
+      "title": "Altcoins outpace bitcoin as celestia jumps 16%, Warsh silent on interest-rate plans",
+      "inference_s": 4.5502567500807345,
+      "status": "unique",
+      "db_id": 8
+    },
+    {
+      "source_index": 9,
+      "title": "Scammer gets scammed in Ledger spy-chip exploit, loses almost $5 million in bitcoin",
+      "inference_s": 1.9559504589997232,
+      "status": "unique",
+      "db_id": 9
+    },
+    {
+      "source_index": 10,
+      "title": "Live updates: Bitcoin dips to $81,000 as stocks slide, VIX soars ahead of Black Monday anniversary",
+      "inference_s": 4.327906749909744,
+      "status": "unique",
+      "db_id": 10
+    },
+    {
+      "source_index": 11,
+      "title": "MSCI approves rules that could eject Strategy, Metaplanet from equity indexes",
+      "inference_s": 2.9364223330048844,
+      "status": "unique",
+      "db_id": 11
+    },
+    {
+      "source_index": 12,
+      "title": "XRP has failed to make holders rich like bitcoin and ether. Here’s why",
+      "inference_s": 3.2861504999455065,
+      "status": "unique",
+      "db_id": 12
+    },
+    {
+      "source_index": 13,
+      "title": "An OpenAI agent ran out of Ethereum funds, and took from a wallet it did not own",
+      "inference_s": 2.7925301250070333,
+      "status": "unique",
+      "db_id": 13
+    },
+    {
+      "source_index": 14,
+      "title": "Bitcoin buyers snap up a brief drop below $80,000 as Asian stocks rebound",
+      "inference_s": 2.453965332941152,
+      "status": "unique",
+      "db_id": 14
+    },
+    {
+      "source_index": 15,
+      "title": "At the White House, crypto policy vacancy looms large",
+      "inference_s": 3.233019582927227,
+      "status": "unique",
+      "db_id": 15
+    },
+    {
+      "source_index": 16,
+      "title": "Banks could slow stablecoin growth by paying savers more, BIS paper finds",
+      "inference_s": 3.432720332988538,
+      "status": "unique",
+      "db_id": 16
+    },
+    {
+      "source_index": 17,
+      "title": "Chip-stock bets lost $52 million in 10 minutes with Wall Street shut",
+      "inference_s": 3.469615750014782,
+      "status": "unique",
+      "db_id": 17
+    },
+    {
+      "source_index": 18,
+      "title": "Stablecoin supply stalls, but payments jump 45% as Visa, Mastercard and Stripe connect crypto to cash",
+      "inference_s": 3.101151082897559,
+      "status": "unique",
+      "db_id": 18
+    },
+    {
+      "source_index": 19,
+      "title": "Bitcoin’s $100,000 year-end hope divides analysts as inflation clouds outlook",
+      "inference_s": 3.1716569579439238,
+      "status": "unique",
+      "db_id": 19
+    },
+    {
+      "source_index": 20,
+      "title": "Deutsche Bank targets Asia crypto custody expansion in 2027 as German launch nears",
+      "inference_s": 2.446849957923405,
+      "status": "unique",
+      "db_id": 20
+    },
+    {
+      "source_index": 21,
+      "title": "Bitcoin, Korea’s Kospi and Nasdaq futures rally as China GDP beats estimates",
+      "inference_s": 2.487710584071465,
+      "status": "unique",
+      "db_id": 21
+    },
+    {
+      "source_index": 22,
+      "title": "XRP Ledger is set to fix its lending code before anyone can use it",
+      "inference_s": 2.8024011249653995,
+      "status": "unique",
+      "db_id": 22
+    },
+    {
+      "source_index": 23,
+      "title": "Zcash developers plan a fix to keep ZEC swaps private from future quantum computers",
+      "inference_s": 3.696448624948971,
+      "status": "unique",
+      "db_id": 23
+    },
+    {
+      "source_index": 24,
+      "title": "Bitcoin whale moves $34 million in BTC it got in 2013 when coins traded at $131",
+      "inference_s": 2.7264230001019314,
+      "status": "unique",
+      "db_id": 24
+    },
+    {
+      "source_index": 25,
+      "title": "CME’s bitcoin cash, uniswap futures, global PMIs: Crypto Week Ahead",
+      "inference_s": 4.58510429202579,
+      "status": "unique",
+      "db_id": 25
+    },
+    {
+      "source_index": 26,
+      "title": "Crypto vault deposits top $10 billion as lending risks draw regulatory scrutiny",
+      "inference_s": 2.2929364580195397,
+      "status": "unique",
+      "db_id": 26
+    },
+    {
+      "source_index": 27,
+      "title": "JPMorgan's JPM Coin, representing dollar deposits, is coming to Ethereum: Bloomberg",
+      "inference_s": 2.603781000012532,
+      "status": "unique",
+      "db_id": 27
+    },
+    {
+      "source_index": 28,
+      "title": "Strategy's price chart is about to flash a major bullish signal weeks after bitcoin did",
+      "inference_s": 4.240403499919921,
+      "status": "unique",
+      "db_id": 28
+    },
+    {
+      "source_index": 29,
+      "title": "Live updates: Bitcoin edges higher as U.S. stocks rebound early Monday",
+      "inference_s": 4.397357041016221,
+      "status": "unique",
+      "db_id": 29
+    },
+    {
+      "source_index": 30,
+      "title": "Bitcoin mining offshoot Nscale loses Microsoft AI deal as power delay stretches into 2030s",
+      "inference_s": 3.2818354580085725,
+      "status": "unique",
+      "db_id": 30
+    },
+    {
+      "source_index": 31,
+      "title": "U.S. CFTC rebuffs CME legal stance in consequential fight over perpetual futures",
+      "inference_s": 3.211515332921408,
+      "status": "unique",
+      "db_id": 31
+    },
+    {
+      "source_index": 32,
+      "title": "Zerohash rolls out a new tool to move crypto without copying wallet addresses",
+      "inference_s": 2.7267752499319613,
+      "status": "unique",
+      "db_id": 32
+    },
+    {
+      "source_index": 33,
+      "title": "Bitcoin extends bounce above $82,000 as stocks rebound, DeFi tokens lead altcoin gains",
+      "inference_s": 5.988072416977957,
+      "status": "unique",
+      "db_id": 33
+    },
+    {
+      "source_index": 34,
+      "title": "Tether: Senator's investigation misses positive work that's led to lower Iran volumes",
+      "inference_s": 3.7735308329574764,
+      "status": "unique",
+      "db_id": 34
+    },
+    {
+      "source_index": 35,
+      "title": "Bitcoin ETFs just saw their biggest day in a month thanks entirely to BlackRock",
+      "inference_s": 2.578533750027418,
+      "status": "unique",
+      "db_id": 35
+    },
+    {
+      "source_index": 36,
+      "title": "South Korean IPO plunge deepens AI market jitters as brent tops $111",
+      "inference_s": 2.4719803750049323,
+      "status": "unique",
+      "db_id": 36
+    },
+    {
+      "source_index": 37,
+      "title": "Live updates: Market jitters persist as the AI selloff deepens",
+      "inference_s": 8.605499541037716,
+      "status": "unique",
+      "db_id": 37
+    },
+    {
+      "source_index": 38,
+      "title": "Bitcoin drops to $81,400 as Asian chip stocks tumble, options traders seek downside protection",
+      "inference_s": 5.220556708984077,
+      "status": "unique",
+      "db_id": 38
+    },
+    {
+      "source_index": 39,
+      "title": "Equity weakness could damp demand for bitcoin after biggest ETF inflows in a month",
+      "inference_s": 2.26260629191529,
+      "status": "unique",
+      "db_id": 39
+    },
+    {
+      "source_index": 40,
+      "title": "JPMorgan sees 10% annual bitcoin returns, topping stocks, bonds and gold over next decade",
+      "inference_s": 3.053911374998279,
+      "status": "unique",
+      "db_id": 40
+    },
+    {
+      "source_index": 41,
+      "title": "BlackRock seeks to shield bitcoin investors from losses after rival fund weathers 50% crash",
+      "inference_s": 3.3757250419585034,
+      "status": "unique",
+      "db_id": 41
+    },
+    {
+      "source_index": 42,
+      "title": "Kazakhstan court bars Coinbase, five others from unlicensed crypto services in Astana International Financial Centre",
+      "inference_s": 2.4666162920184433,
+      "status": "unique",
+      "db_id": 42
+    },
+    {
+      "source_index": 43,
+      "title": "The Coinbase allegations expose Bitcoin's corporate governance gap",
+      "inference_s": 3.925020333030261,
+      "status": "unique",
+      "db_id": 43
+    },
+    {
+      "source_index": 44,
+      "title": "Ripple brings Wall Street into 24/7 stock bets, but HSBC warns markets are still thin",
+      "inference_s": 2.8943176669999957,
+      "status": "unique",
+      "db_id": 44
+    },
+    {
+      "source_index": 45,
+      "title": "Solana’s Alpenglow, its biggest network overhaul since 2020, goes live Wednesday",
+      "inference_s": 3.0715052919695154,
+      "status": "unique",
+      "db_id": 45
+    },
+    {
+      "source_index": 46,
+      "title": "Bitcoin hovers around $83,000 as AI earnings revive tech, ZEC jumps 11%",
+      "inference_s": 2.775616417056881,
+      "status": "unique",
+      "db_id": 46
+    },
+    {
+      "source_index": 47,
+      "title": "Tether leads $15 million funding round for AI-focused payment startup Mural",
+      "inference_s": 2.6974032920552418,
+      "status": "unique",
+      "db_id": 47
+    },
+    {
+      "source_index": 48,
+      "title": "Monero futures are again heating with leverage, raising volatility risks",
+      "inference_s": 2.988368999911472,
+      "status": "unique",
+      "db_id": 48
+    },
+    {
+      "source_index": 49,
+      "title": "SpaceX and Tesla explore merger that would unite more than 30,000 bitcoin",
+      "inference_s": 2.1853581669274718,
+      "status": "unique",
+      "db_id": 49
+    },
+    {
+      "source_index": 50,
+      "title": "Bitcoin risk management grows more popular as the 'just bet on price' era fades",
+      "inference_s": 2.4119035000912845,
+      "status": "unique",
+      "db_id": 50
+    },
+    {
+      "source_index": 51,
+      "title": "Live updates: Bitcoin clings to $82,500 as SpaceX results lift stock futures",
+      "inference_s": 4.245464083971456,
+      "status": "unique",
+      "db_id": 51
+    },
+    {
+      "source_index": 52,
+      "title": "Dogecoin wallet, app teams unite in push to give DOGE more everyday uses",
+      "inference_s": 2.8266286249272525,
+      "status": "unique",
+      "db_id": 52
+    },
+    {
+      "source_index": 53,
+      "title": "OCC's final rule to start fresh in weighing stablecoin rewards against GENIUS Act ban",
+      "inference_s": 3.9584199590608478,
+      "status": "unique",
+      "db_id": 53
+    },
+    {
+      "source_index": 54,
+      "title": "Crypto Long & Short: Why real-world assets need fixed-rate loans onchain",
+      "inference_s": 4.314026999985799,
+      "status": "unique",
+      "db_id": 54
+    },
+    {
+      "source_index": 55,
+      "title": "Bitcoin ETFs attract $1.08 billion in 3 days but it may not be enough for a steep rally",
+      "inference_s": 2.684693417046219,
+      "status": "unique",
+      "db_id": 55
+    },
+    {
+      "source_index": 56,
+      "title": "Bitcoin gives back its run at $85,000 as Tesla and Meta fail to calm AI nerves",
+      "inference_s": 2.9081012920942158,
+      "status": "unique",
+      "db_id": 56
+    },
+    {
+      "source_index": 57,
+      "title": "China seeks to seize 61,800 BTC tied to $5.7 billion fraud scheme",
+      "inference_s": 3.0604842499597,
+      "status": "unique",
+      "db_id": 57
+    },
+    {
+      "source_index": 58,
+      "title": "Asian stocks tumble, bitcoin retreats as China enters bear market",
+      "inference_s": 1.9806475420482457,
+      "status": "unique",
+      "db_id": 58
+    },
+    {
+      "source_index": 59,
+      "title": "Live updates: Bitcoin’s round trip to $85,000 burns traders on both sides",
+      "inference_s": 5.528085291967727,
+      "status": "unique",
+      "db_id": 59
+    },
+    {
+      "source_index": 60,
+      "title": "Ethereum’s four-minute settlement plan could lower the cost of moving crypto",
+      "inference_s": 2.629586457973346,
+      "status": "unique",
+      "db_id": 60
+    },
+    {
+      "source_index": 61,
+      "title": "Crypto for Advisors: Stablecoins are ready for prime time",
+      "inference_s": 4.307318708044477,
+      "status": "unique",
+      "db_id": 61
+    },
+    {
+      "source_index": 62,
+      "title": "A16z is the latest VC giant to widen bets beyond crypto and into AI and emerging tech",
+      "inference_s": 2.8479063749546185,
+      "status": "unique",
+      "db_id": 62
+    },
+    {
+      "source_index": 63,
+      "title": "Senate's top Democratic investigator looking into Tether payments to Bo Hines' firm",
+      "inference_s": 3.8268642919138074,
+      "status": "unique",
+      "db_id": 63
+    },
+    {
+      "source_index": 64,
+      "title": "Bitcoin, gold trim early losses as yen gives up gains. Oil stays near $100",
+      "inference_s": 2.64007937500719,
+      "status": "unique",
+      "db_id": 64
+    },
+    {
+      "source_index": 65,
+      "title": "Ethereum delays Glamsterdam test after security devs flag risk to existing contracts",
+      "inference_s": 3.1735988749423996,
+      "status": "unique",
+      "db_id": 65
+    },
+    {
+      "source_index": 66,
+      "title": "Cardano holders are being asked to bet $5 million on copper hitting a new record",
+      "inference_s": 3.899965125019662,
+      "status": "unique",
+      "db_id": 66
+    },
+    {
+      "source_index": 67,
+      "title": "Franklin Templeton adds $150 million in fund shares to XRP Ledger, all in one wallet",
+      "inference_s": 3.2455723750172183,
+      "status": "unique",
+      "db_id": 67
+    },
+    {
+      "source_index": 68,
+      "title": "Robinhood sees surge in bitcoin, gold prediction markets as traders move beyond sports",
+      "inference_s": 3.095209249993786,
+      "status": "unique",
+      "db_id": 68
+    },
+    {
+      "source_index": 69,
+      "title": "Bitcoin Core changes security rules as AI makes finding code bugs dangerously easy",
+      "inference_s": 3.237813291954808,
+      "status": "unique",
+      "db_id": 69
+    },
+    {
+      "source_index": 70,
+      "title": "Bitcoin's price is as jumpy as Nvidia's and eight times more turbulent than the euro",
+      "inference_s": 3.0126822080928832,
+      "status": "unique",
+      "db_id": 70
+    },
+    {
+      "source_index": 71,
+      "title": "Live updates: Bitcoin holds above $81,000 as oil prices hit six-month high",
+      "inference_s": 3.713021333911456,
+      "status": "unique",
+      "db_id": 71
+    },
+    {
+      "source_index": 72,
+      "title": "Bitcoin appears to have decoupled from midterm cycle bottom history",
+      "inference_s": 2.4639950410928577,
+      "status": "unique",
+      "db_id": 72
+    },
+    {
+      "source_index": 73,
+      "title": "Sweden’s central bank revives e-krona debate as stablecoins and digital euro loom",
+      "status": "dropped_not_top10"
+    }
+  ]
+}
