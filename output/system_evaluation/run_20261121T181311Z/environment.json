@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-11-21T18:13:16.768976+00:00",
+  "model_name": "MacBook Pro",
+  "chip": "Apple M5",
+  "cores": "10 (4 Super and 6 Efficiency)",
+  "memory": "24 GB",
+  "macos": "27.0.1",
+  "python": "3.12.10",
+  "torch": "2.13.0",
+  "transformers": "5.14.1",
+  "sentence_transformers": "5.6.0",
+  "mps_available": true,
+  "power_source": [
+    "Now drawing from 'AC Power'"
+  ],
+  "git_commit": "fe4f67f53ee27b9a1b79636a8f08235ac1b33b04",
+  "flan_device": "mps",
+  "deberta_device": "mps",
+  "minilm_device": "mps:0",
+  "flan_max_input_tokens": 3072,
+  "flan_max_new_tokens": 192,
+  "articles": 73,
+  "inputs": "output/flan_evaluation/dual_reference_evaluation/run_20261101T153358_903997Z/evaluation_inputs.json"
+}
